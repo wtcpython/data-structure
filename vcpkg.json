@@ -1,0 +1,7 @@
+{
+  "name": "data-structure",
+  "version": "1.0",
+  "dependencies": [
+    "gtest"
+  ]
+}

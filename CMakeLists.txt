@@ -10,7 +10,7 @@ enable_testing()
 
 find_package(GTest CONFIG REQUIRED)
 
-add_executable(${PROJECT_NAME} 8.5/b.cpp)
+add_executable(${PROJECT_NAME} src/pro/3-5.cpp)
 
 target_link_libraries(${PROJECT_NAME} PRIVATE GTest::gtest GTest::gtest_main GTest::gmock GTest::gmock_main)
 
